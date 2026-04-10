@@ -20,7 +20,6 @@ export default function SevaLanding() {
             </div>
             <span className="font-script text-xl text-amber-900">Seva</span>
           </div>
-          <div className="text-sm text-gray-600">cafe & bakery</div>
         </div>
       </div>
 
@@ -36,7 +35,6 @@ export default function SevaLanding() {
           <h1 className="text-4xl md:text-5xl font-script text-amber-900 mb-2">
             Seva
           </h1>
-          <p className="text-gray-600 text-lg">café & bakery by V.M</p>
         </div>
 
         {/* Pink Buttons Section */}
@@ -51,7 +49,7 @@ export default function SevaLanding() {
           </a>
 
           <a
-            href="https://t.me"
+            href="https://t.me/+998882240220"
             target="_blank"
             rel="noopener noreferrer"
             className="block w-full bg-gradient-to-r from-pink-300 to-pink-200 hover:from-pink-400 hover:to-pink-300 text-black font-bold py-4 px-6 rounded-2xl text-center transition shadow-md hover:shadow-lg flex items-center justify-center gap-2"
@@ -75,13 +73,6 @@ export default function SevaLanding() {
           >
             <FaPhone size={18} /> +998 90 710 29 39
           </a>
-
-          <a
-            href="tel:+998917122939"
-            className="block w-full bg-gradient-to-r from-pink-300 to-pink-200 hover:from-pink-400 hover:to-pink-300 text-black font-bold py-4 px-6 rounded-2xl text-center transition shadow-md hover:shadow-lg flex items-center justify-center gap-2"
-          >
-            <FaPhone size={18} /> +998 91 712 29 39
-          </a>
         </div>
 
         {/* Divider */}
@@ -101,14 +92,6 @@ export default function SevaLanding() {
             referrerPolicy="no-referrer-when-downgrade"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.5432547896!2d64.430866!3d39.776589!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1sSeva%20Cafe%20Bakery!2s39.776589%2C64.430866!5e0!3m2!1sen!2sus!4v1712769600000"
           ></iframe>
-        </div>
-
-        {/* Footer */}
-        <div className="text-center text-gray-600 py-8 border-t border-pink-200">
-          <p className="font-script text-3xl text-amber-900 mb-2">Seva</p>
-          <p className="text-xs text-gray-500 mt-4">
-            © 2024 Seva Café & Bakery
-          </p>
         </div>
       </div>
 
