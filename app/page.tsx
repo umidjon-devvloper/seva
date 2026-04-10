@@ -106,7 +106,6 @@ export default function SevaLanding() {
         {/* Footer */}
         <div className="text-center text-gray-600 py-8 border-t border-pink-200">
           <p className="font-script text-3xl text-amber-900 mb-2">Seva</p>
-          <p className="text-sm">Fayzobod Street, Tashkent</p>
           <p className="text-xs text-gray-500 mt-4">
             © 2024 Seva Café & Bakery
           </p>
