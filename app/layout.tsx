@@ -2,16 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Seva - Café & Bakery",
-  description: "Premium café and bakery in Tashkent. Order now!",
+  title: "Seva - 💍",
+  description: "Seva 💍",
   openGraph: {
-    title: "Seva - Café & Bakery",
-    description: "Premium café and bakery in Tashkent",
-    images: [
-      {
-        url: "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200",
-      },
-    ],
+    title: "Seva 💍",
+    description: "Seva 💍",
   },
 };
 
