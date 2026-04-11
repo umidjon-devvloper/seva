@@ -40,7 +40,7 @@ export default function SevaLanding() {
         {/* Pink Buttons Section */}
         <div className="space-y-3 mb-12">
           <a
-            href="https://instagram.com"
+            href="https://instagram.com/seva_bridal_premium"
             target="_blank"
             rel="noopener noreferrer"
             className="block w-full bg-gradient-to-r from-pink-300 to-pink-200 hover:from-pink-400 hover:to-pink-300 text-black font-bold py-4 px-6 rounded-2xl text-center transition shadow-md hover:shadow-lg flex items-center justify-center gap-2"
@@ -61,24 +61,24 @@ export default function SevaLanding() {
         {/* Divider */}
         <div className="flex items-center gap-4 mb-8">
           <div className="flex-1 h-px bg-gradient-to-r from-transparent to-pink-200"></div>
-          <span className="text-2xl">🎂</span>
+          <span className="text-2xl">💍</span>
           <div className="flex-1 h-px bg-gradient-to-l from-transparent to-pink-200"></div>
         </div>
 
         {/* Contact Section */}
         <div className="space-y-3 mb-12">
           <a
-            href="tel:+998907102939"
+            href="tel:++99888-224-02-20"
             className="block w-full bg-gradient-to-r from-pink-300 to-pink-200 hover:from-pink-400 hover:to-pink-300 text-black font-bold py-4 px-6 rounded-2xl text-center transition shadow-md hover:shadow-lg flex items-center justify-center gap-2"
           >
-            <FaPhone size={18} /> +998 90 710 29 39
+            <FaPhone size={18} /> +998 88 224 02 20
           </a>
         </div>
 
         {/* Divider */}
         <div className="flex items-center gap-4 mb-8">
           <div className="flex-1 h-px bg-gradient-to-r from-transparent to-pink-200"></div>
-          <span className="text-2xl">🎂</span>
+          <span className="text-2xl">💍</span>
           <div className="flex-1 h-px bg-gradient-to-l from-transparent to-pink-200"></div>
         </div>
 
