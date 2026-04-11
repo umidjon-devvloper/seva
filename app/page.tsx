@@ -83,7 +83,8 @@ export default function SevaLanding() {
         </div>
 
         {/* Map Section */}
-        <div className="rounded-3xl overflow-hidden shadow-xl mb-8">
+        {/* Map Section */}
+        <div className="rounded-3xl overflow-hidden shadow-xl mb-6">
           <iframe
             width="100%"
             height="400"
@@ -92,6 +93,35 @@ export default function SevaLanding() {
             referrerPolicy="no-referrer-when-downgrade"
             src="https://maps.google.com/maps?q=39.776589,64.430866&z=16&output=embed"
           ></iframe>
+        </div>
+
+        {/* Map Buttons */}
+        <div className="grid grid-cols-2 gap-3 mb-12">
+          {/* Google Maps */}
+          <a
+            href="https://maps.google.com/?q=39.776589,64.430866"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-4 rounded-2xl text-center shadow-md"
+          >
+            Google Maps
+          </a>
+
+          {/* Yandex Navigator */}
+          <button
+            onClick={() => {
+              window.location.href =
+                "yandexnavi://build_route_on_map?lat_to=39.776589&lon_to=64.430866";
+
+              setTimeout(() => {
+                window.location.href =
+                  "https://yandex.com/maps/?rtext=~39.776589,64.430866";
+              }, 1200);
+            }}
+            className="bg-yellow-400 hover:bg-yellow-500 text-black font-bold py-3 px-4 rounded-2xl text-center shadow-md"
+          >
+            Yandex
+          </button>
         </div>
       </div>
 
